@@ -1,10 +1,10 @@
 # homebrew-tokenbar
 
-Homebrew tap for [TokenBar](https://github.com/ClemShips/TokenBar).
+Homebrew tap for [TokenBar](https://github.com/DASILVAClement/TokenBar).
 
 ## Install
 
 ```bash
-brew tap clemships/tokenbar
+brew tap dasilvaclement/tokenbar
 brew install --cask tokenbar
 ```
